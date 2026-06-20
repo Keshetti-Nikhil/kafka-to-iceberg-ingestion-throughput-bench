@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: kafka-to-iceberg-ingestion-throughput-bench
+message: "A Go discrete-event simulation of Kafka->Iceberg ingestion throughput, batch size, and commit contention."
+authors:
+  - family-names: "Keshetti"
+    given-names: "Nikhil"
+date-released: "2025-07-02"
+version: "0.5.0"
+license: "MIT"
+url: "https://github.com/Keshetti-Nikhil/kafka-to-iceberg-ingestion-throughput-bench"

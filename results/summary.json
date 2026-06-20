@@ -1,0 +1,141 @@
+{
+  "n_events": 4000000,
+  "batch_sweep_writers": 4,
+  "writer_sweep_batch": 20000,
+  "batch_sweep": [
+    {
+      "writers": 4,
+      "batch": 1,
+      "throughput_eps": 62.50000781201269,
+      "files": 4000000,
+      "conflicts": 3999999,
+      "conflict_rate": 0.99999975,
+      "p50_commit_ms": 63.9995,
+      "p99_commit_ms": 63.9995,
+      "makespan_ms": 63999992.0005
+    },
+    {
+      "writers": 4,
+      "batch": 10,
+      "throughput_eps": 625.000780762694,
+      "files": 400000,
+      "conflicts": 399999,
+      "conflict_rate": 0.9999975,
+      "p50_commit_ms": 63.995,
+      "p99_commit_ms": 63.995,
+      "makespan_ms": 6399992.005
+    },
+    {
+      "writers": 4,
+      "batch": 100,
+      "throughput_eps": 6250.077637683156,
+      "files": 40000,
+      "conflicts": 39999,
+      "conflict_rate": 0.999975,
+      "p50_commit_ms": 63.95,
+      "p99_commit_ms": 63.95,
+      "makespan_ms": 639992.05
+    },
+    {
+      "writers": 4,
+      "batch": 1000,
+      "throughput_eps": 62507.32507715748,
+      "files": 4000,
+      "conflicts": 3999,
+      "conflict_rate": 0.99975,
+      "p50_commit_ms": 63.5,
+      "p99_commit_ms": 63.5,
+      "makespan_ms": 63992.5
+    },
+    {
+      "writers": 4,
+      "batch": 10000,
+      "throughput_eps": 625293.1061435047,
+      "files": 400,
+      "conflicts": 399,
+      "conflict_rate": 0.9975,
+      "p50_commit_ms": 59,
+      "p99_commit_ms": 59,
+      "makespan_ms": 6397
+    },
+    {
+      "writers": 4,
+      "batch": 100000,
+      "throughput_eps": 6369426.751592357,
+      "files": 40,
+      "conflicts": 3,
+      "conflict_rate": 0.075,
+      "p50_commit_ms": 8,
+      "p99_commit_ms": 40,
+      "makespan_ms": 628
+    }
+  ],
+  "writer_sweep": [
+    {
+      "writers": 1,
+      "batch": 20000,
+      "throughput_eps": 1111111.111111111,
+      "files": 200,
+      "conflicts": 0,
+      "conflict_rate": 0,
+      "p50_commit_ms": 8,
+      "p99_commit_ms": 8,
+      "makespan_ms": 3600
+    },
+    {
+      "writers": 2,
+      "batch": 20000,
+      "throughput_eps": 1249219.237976265,
+      "files": 200,
+      "conflicts": 199,
+      "conflict_rate": 0.995,
+      "p50_commit_ms": 22,
+      "p99_commit_ms": 22,
+      "makespan_ms": 3202
+    },
+    {
+      "writers": 4,
+      "batch": 20000,
+      "throughput_eps": 1249219.237976265,
+      "files": 200,
+      "conflicts": 199,
+      "conflict_rate": 0.995,
+      "p50_commit_ms": 54,
+      "p99_commit_ms": 54,
+      "makespan_ms": 3202
+    },
+    {
+      "writers": 8,
+      "batch": 20000,
+      "throughput_eps": 1249219.237976265,
+      "files": 200,
+      "conflicts": 199,
+      "conflict_rate": 0.995,
+      "p50_commit_ms": 118,
+      "p99_commit_ms": 118,
+      "makespan_ms": 3202
+    },
+    {
+      "writers": 16,
+      "batch": 20000,
+      "throughput_eps": 1201201.2012012012,
+      "files": 208,
+      "conflicts": 207,
+      "conflict_rate": 0.9951923076923077,
+      "p50_commit_ms": 246,
+      "p99_commit_ms": 251,
+      "makespan_ms": 3330
+    },
+    {
+      "writers": 32,
+      "batch": 20000,
+      "throughput_eps": 1115448.9682097044,
+      "files": 224,
+      "conflicts": 223,
+      "conflict_rate": 0.9955357142857143,
+      "p50_commit_ms": 502,
+      "p99_commit_ms": 509.5,
+      "makespan_ms": 3586
+    }
+  ]
+}

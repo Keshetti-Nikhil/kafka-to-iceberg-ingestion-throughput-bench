@@ -1,0 +1,17 @@
+=== RUN   TestSimulateIsDeterministic
+--- PASS: TestSimulateIsDeterministic (0.00s)
+=== RUN   TestFileCountMatchesCommits
+--- PASS: TestFileCountMatchesCommits (0.00s)
+=== RUN   TestPerEventCommitsCollapseThroughput
+--- PASS: TestPerEventCommitsCollapseThroughput (0.01s)
+=== RUN   TestSingleWriterHasNoConflicts
+--- PASS: TestSingleWriterHasNoConflicts (0.00s)
+=== RUN   TestConflictsRiseWithWriters
+--- PASS: TestConflictsRiseWithWriters (0.00s)
+=== RUN   TestThroughputPlateausUnderCommitBottleneck
+--- PASS: TestThroughputPlateausUnderCommitBottleneck (0.00s)
+=== RUN   TestRunBenchShape
+--- PASS: TestRunBenchShape (0.01s)
+PASS
+ok  	kafkaiceberg	0.232s
+?   	kafkaiceberg/cmd/bench	[no test files]
